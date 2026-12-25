@@ -13,6 +13,7 @@ LLM 推理服务与调度实验：vLLM 部署与压测、前缀缓存、多副�
 ## 笔记索引
 
 - [vLLM 前缀缓存机制](notes/2026-12-24-vllm-prefix-caching.md) — 满块缓存、哈希链、LRU 淘汰，及首个 bench 的实验设计
+- [SGLang RadixAttention 与 cache-aware scheduling](notes/2026-12-25-sglang-radixattention.md) — radix tree 索引 vs vLLM 满块哈希、lpm/dfs-weight 需显式开启（默认 fcfs）、防饥饿 aging，及三组对照实验设计
 - [准入控制小实验](experiments/admission-control.md) — 固定并发上限下排队 vs 拒绝的对照方案
 
 ## 约定
