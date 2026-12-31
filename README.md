@@ -17,6 +17,7 @@ LLM 推理服务与调度实验：vLLM 部署与压测、前缀缓存、多副�
 - [vLLM Chunked Prefill 与 token budget 调度](notes/2026-12-26-vllm-chunked-prefill.md) — V1 默认开启、decode 优先+prefill 切块、`max_num_batched_tokens` 三档对照实验设计与预写判定标准
 - [多副本路由与负载倾斜：llm-d 亲和过滤 + TTFT 闸门](notes/2026-12-28-llm-d-multi-replica-routing.md) — 亲和做过滤不做打分、纯亲和必热点、饱和破粘与校准不可抄，及两副本缩小版三策略对照设计
 - [vLLM 准入控制三层上限](notes/2026-12-29-vllm-admission-control.md) — 运行/排队/prefill 积压三道门、503 早拒绝、TTFT 公式定 token 阀，及四组对照实验设计
+- [vLLM Router：Program 级调度](notes/2026-12-31-vllm-router-program-scheduling.md) — 请求级路由之上加 Program 亲和+RequestPool 准入+Progress-TTL，binding_only 消融、token 计数不准反噬，及四组对照实验设计
 - [准入控制小实验](experiments/admission-control.md) — 固定并发上限下排队 vs 拒绝的对照方案
 
 ## 约定
